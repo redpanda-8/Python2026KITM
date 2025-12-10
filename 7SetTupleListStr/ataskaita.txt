@@ -1,0 +1,61 @@
+Unikalūs žaidėjai:
+Asta
+Aušra
+Dovydas
+Eglė
+Gabija
+Ieva
+Jonas
+Justas
+Kajus
+Kamilė
+Laura
+Lukas
+Marius
+Ona
+Pijus
+Rūta
+Saulius
+Tomas
+Ugnė
+Viktorija
+Ąžuolas
+Česlovas
+Šarūnas
+Ūla
+Živilė
+
+Rungtynių skaičius kiekvienam žaidėjui:
+Asta - 6 rungtynės
+Aušra - 9 rungtynės
+Dovydas - 6 rungtynės
+Eglė - 10 rungtynės
+Gabija - 7 rungtynės
+Ieva - 7 rungtynės
+Jonas - 5 rungtynės
+Justas - 11 rungtynės
+Kajus - 9 rungtynės
+Kamilė - 8 rungtynės
+Laura - 8 rungtynės
+Lukas - 8 rungtynės
+Marius - 6 rungtynės
+Ona - 11 rungtynės
+Pijus - 11 rungtynės
+Rūta - 6 rungtynės
+Saulius - 9 rungtynės
+Tomas - 9 rungtynės
+Ugnė - 6 rungtynės
+Viktorija - 9 rungtynės
+Ąžuolas - 9 rungtynės
+Česlovas - 10 rungtynės
+Šarūnas - 2 rungtynės
+Ūla - 9 rungtynės
+Živilė - 9 rungtynės
+
+Žaidėjas(-ai), laimėję daugiausia rungtynių:
+Maks. laimėjimų skaičius: 7
+Aušra
+
+Žaidėjas(-ai), pelnę daugiausia įvarčių:
+Maks. įvarčių skaičius: 29
+Aušra

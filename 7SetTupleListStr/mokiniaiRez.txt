@@ -1,0 +1,30 @@
+Aukščiausias pažymys: 10
+Mokiniai su aukščiausiu pažymiu:
+Saulius Šarka
+Laura Jonaitė
+Jonas Pocius
+Ieva Kairytė
+Ugnė Bartušaitė
+Dovydas Kazlauskas
+Kajus Balčiūnas
+Marius Norkaitis
+Viktorija Petrauskaitė
+Iš viso: 9 mokiniai
+
+Žemiausias pažymys: 1
+Mokiniai su žemiausiu pažymiu:
+Jonas Norkaitis
+Laura Grigaitė
+Asta Šarka
+Dovydas Kvedaraitis
+Kamilė Pociūtė
+Marius Jankauskas
+Viktorija Šarka
+Gabija Kazlauskaitė
+Dovydas Kvedaraitis
+Eglė Bartušaitė
+Jonas Brazauskas
+Justas Norkaitis
+Iš viso: 12 mokiniai
+
+Bendras visų mokinių vidurkis: 5.27
