@@ -1,0 +1,12 @@
+Byla duom1.txt 1 eilute elementas 'a' nera sveikasis skaicius
+Byla duom1.txt 1 eilute elementas '15#' nera sveikasis skaicius
+Byla duom1.txt 5 eilute elementas 'Labai' nera sveikasis skaicius
+Byla duom1.txt 5 eilute elementas 'sunku' nera sveikasis skaicius
+Byla duom3.txt 2 eilute elementas '8x' nera sveikasis skaicius
+Byla duom3.txt 3 eilute elementas '2x' nera sveikasis skaicius
+Byla duom5.txt 4 eilute elementas 'AČIŪ' nera sveikasis skaicius
+Byla duom5.txt 5 eilute elementas '5.8' nera sveikasis skaicius
+Byla duom8.txt 3 eilute elementas '5x' nera sveikasis skaicius
+Byla duom8.txt 3 eilute elementas 'w' nera sveikasis skaicius
+Byla duom8.txt 4 eilute elementas 'Ą' nera sveikasis skaicius
+Byla duom8.txt 4 eilute elementas 'č' nera sveikasis skaicius

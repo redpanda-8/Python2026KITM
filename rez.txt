@@ -1,0 +1,4 @@
+Sveikuju skaiciu kiekis: 211
+Suma: 7194
+Didziausias skaicius: 1500 (kiekis: 2)
+Maziausias skaicius: -54 (kiekis: 1)
