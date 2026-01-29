@@ -1,0 +1,82 @@
+Registracijų validavimo sistema (CSV > TXT)
+Situacija - Turime registracijos duomenis faile registracija.csv su laukais: vardas, email, slaptazodis, amzius, miestas, telefonas.
+
+Reikia sukurti programą, kuri:
+1. nuskaitys CSV failą
+2. patikrins kiekvieną įrašą pagal validacijos taisykles
+3. aptiks dublikatus (pagal email ir pagal vardą)
+4. sugeneruos ataskaitą į TXT failą ataskaita.txt
+
+Failo formatas - Įvestis:
+1. Failas: registracijos.csv
+2. Koduotė: UTF-8
+3. Pirmoji eilutė – antraštė (stulpelių pavadinimai)
+Išvestis:
+4. Failas: ataskaita.txt
+5. Aiški santrauka + detalės.
+
+Rekomenduojama duomenų struktūra:
+1. vartotojai: list[dict] – visi įrašai (išlaikoma eilučių tvarka)
+2. naudoti_emailai: set – dublikatams pagal email aptikti
+3. vardu_kiekis: dict – vardų pasikartojimui suskaičiuoti
+4. kiekvienas vartotojas turi klaidos: list[str]
+
+Vieno įrašo pavyzdys:
+{
+ "eilute": 2,
+ "vardas": "Jonas Jonaitis",
+ "email": "jonas@gmail.com",
+ "slaptazodis": "Slaptas123!",
+ "amzius": "17",
+ "miestas": "Vilnius",
+ "telefonas": "+37061234567",
+ "klaidos": []
+}
+
+Pastaba: amžių galima laikyti kaip tekstą nuskaitymo metu ir konvertuoti validacijos metu.
+Validacijos taisyklės:
+1. Privalomi laukai (naudoti all()) Privalomi: vardas, email, slaptazodis, amzius
+1.1. turi būti ne tušti
+1.2. negali būti vien tarpai
+2. Email validacija:
+2.1. turėti tik vieną @
+2.2. turėti bent vieną . po @
+2.3. neturėti tarpų
+2.4. neprasidėti/nepasibaigti @ ar .
+3. Slaptažodžio validacija (naudoti any() / all() su generatoriais):
+3.1. ilgis ≥ 10
+3.2. bent 1 didžioji raidė
+3.3. bent 1 mažoji raidė
+3.4. bent 1 skaitmuo
+3.5. bent 1 specialus simbolis iš !@#$%^&*
+3.6. be tarpų
+4. Amžiaus validacija
+4.1. turi būti sveikas skaičius
+4.2. intervale 13–100
+4.3. pilnametis: >= 18 (atskirai žymėti)
+5. Telefonas (papildomas). Leistini formatai:
+5.1. +3706XXXXXXX (12 simbolių, su +)
+5.2. 86XXXXXXX (9 simboliai) – NETINKAMAS
+5.3. Be tarpų, be raidžių.
+5.4. 06XXXXXXX (9 simboliai) –TINKAMAS
+6. Miestas (papildomas). Nebūtinas, bet jei įrašytas: ilgis ≥ 2
+
+Dublikatų logika
+A. Dublikatas pagal email (griežtas)
+1. Jei tas pats email pasikartoja faile:
+1.1. pirmas įrašas laikomas „pagrindiniu“
+1.2. visi vėlesni gauna klaidą: dublikatas_email
+B. Pasikartojantis vardas (minkštas)
+1. Jei vardas pasikartoja ≥ 2 kartus faile:
+1.1. visiems su tuo vardu pridedama žyma/klaida: pasikartojantis_vardas
+
+Ataskaitos reikalavimai (ataskaita.txt)
+1. Santrauka:
+1.1. kiek įrašų nuskaityta (be antraštės)
+1.2. kiek „teisingų“ (be klaidų)
+1.3. kiek su klaidomis
+1.4. kiek dublikatų pagal email
+1.5. TOP 3 dažniausios klaidos (su skaičiais)
+2. Detalės. Kiekvienam vartotojui:
+2.1. [eilutes_nr] Vardas <email> -> klaidos per kablelį
+2.2. Jei vardas ar email tušti – spausdinti (trūksta vardo) / (trūksta email).

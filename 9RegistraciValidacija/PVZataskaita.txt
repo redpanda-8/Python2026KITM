@@ -1,0 +1,82 @@
+====================================
+REGISTRACIJŲ VALIDAVIMO ATASKAITA
+====================================
+
+=== SANTRAUKA ===
+Nuskaityta įrašų: 40
+Teisingi įrašai: 14
+Įrašai su klaidomis: 26
+Dublikatai pagal email: 4
+
+TOP 3 dažniausios klaidos:
+1) nepilnametis (7)
+2) silpnas_slaptazodis (6)
+3) neteisingas_email (5)
+
+------------------------------------
+
+=== DETALĖS ===
+
+[2] Jonas Jonaitis <jonas@gmail.com>
+Klaidos: nepilnametis
+
+[3] Petras Petrauskas <petra@gmail.com>
+Klaidos: silpnas_slaptazodis, nepilnametis
+
+[4] Mantas Kairys <mantas@gmail.com>
+Klaidos: silpnas_slaptazodis, neteisingas_telefonas
+
+[6] (trūksta vardo) <bevardis@gmail.com>
+Klaidos: tuscias_vardas
+
+[7] Rokas Radzevičius <rokas@gmailcom>
+Klaidos: neteisingas_email
+
+[8] Eglė Jonaitytė <egle@gmail.com>
+Klaidos: silpnas_slaptazodis
+
+[9] Tomas Jankauskas <tomas@.lt>
+Klaidos: neteisingas_email, pasikartojantis_vardas
+
+[11] Marius Valys <marius@gmail.com>
+Klaidos: nepilnametis
+
+[12] Greta Povilaitė <greta@gmail.com>
+Klaidos: silpnas_slaptazodis
+
+[14] Justina Jasiūnaitė <justina@gmail.com>
+Klaidos: truksta_miesto
+
+[15] Paulius Paulauskas <paulius@gmail.com>
+Klaidos: neteisingas_amzius
+
+[17] Tadas Tadauskas <(trūksta email)>
+Klaidos: tuscias_email
+
+[18] Monika Monaitytė <monika@gmail.com>
+Klaidos: nepilnametis
+
+[19] Lukas Lukauskas <lukas@gmail.com>
+Klaidos: neteisingas_telefonas
+
+[21] Jonas Jonaitis <jonas@gmail.com>
+Klaidos: dublikatas_email, nepilnametis, pasikartojantis_vardas
+
+[25] Agnė Agnytė <agne@gmail.com>
+Klaidos: nepilnametis
+
+[29] Renata Renaitytė <renata@gmail.com>
+Klaidos: neteisingas_amzius
+
+[31] Gabija Gabrėnaitė <gabija@gmail.com>
+Klaidos: neteisingas_telefonas
+
+[37] Tomas Jankauskas <tomas@.lt>
+Klaidos: dublikatas_email, pasikartojantis_vardas
+
+[39] Mantas Kairys <mantas@gmail.com>
+Klaidos: dublikatas_email, silpnas_slaptazodis, neteisingas_telefonas
+
+------------------------------------
+
+Ataskaita sugeneruota: 2026-01-08 (neprivaloma, bet gal visai įdomu būtų :))
