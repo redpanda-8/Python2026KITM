@@ -1,0 +1,20 @@
+Žaidėjai: Tomas ir Jonas
+Pradžioje 10 lazdelių
+Jonas pradeda žaidimą
+Jonas ima 3 lazdeles. 7 liko
+Tomas ima 3 lazdeles. 4 liko
+Jonas ima 3 lazdeles. 1 liko
+Tomas ima 1 lazdeles. 0 liko
+Laimėjo: Jonas
+Žaidė 1 kartu(s)
+
+Žaidėjai: Kestas ir Petriukas
+Pradžioje 10 lazdelių
+Petriukas pradeda žaidimą
+Petriukas ima 3 lazdeles. 7 liko
+Kestas ima 3 lazdeles. 4 liko
+Petriukas ima 3 lazdeles. 1 liko
+Kestas ima 1 lazdeles. 0 liko
+Laimėjo: Petriukas
+Žaidė 1 kartu(s)
+

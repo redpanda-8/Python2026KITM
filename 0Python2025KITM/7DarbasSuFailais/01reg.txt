@@ -1,0 +1,14 @@
+vartotojas įvedė 4.
+sugeneruotas numeris: 3.
+šiuo 1 spėjimu vartotojas įvedė 2.
+sugeneruotas skaičius didesnis.šiuo 2 spėjimu vartotojas įvedė 3.
+atspėjai!vartotojas atspėjo 2 spėjime.
+vartotojas pasirinko taip -Ar dar nori žaisti?".
+
+vartotojas įvedė 2.
+sugeneruotas numeris: 1.
+šiuo 1 spėjimu vartotojas įvedė 2.
+sugeneruotas skaičius mažesnis.šiuo 2 spėjimu vartotojas įvedė 1.
+atspėjai!vartotojas atspėjo 2 spėjime.
+vartotojas pasirinko taip -Ar dar nori žaisti?".
+
